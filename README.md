@@ -38,7 +38,7 @@ split and no high voice.
 
 ### Checks on hardware models
 
-These need [wren7-rtl](https://github.com/skmp/wren7-rtl) and caique-rtl
+These need [wren7-rtl](https://github.com/skmp/wren7-rtl) and [caique-rtl](https://github.com/skmp/caique-rtl)
 (the fpgadc ARM7DI and AICA models), plus the dc-dca3 `arm-eabi` toolchain.
 
     # ARM7 decoder on wren7: bit-exact nibbles + MCLK per second of audio
