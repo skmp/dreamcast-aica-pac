@@ -1,0 +1,18 @@
+# generated audio and streams
+*.wav
+*.pac
+*.pac.tmp
+*.raw
+*.mp3
+*.APM
+
+# build outputs
+__pycache__/
+*.so
+*.o
+*.elf
+*.bin
+dsp/play_caique
+
+# local backup of the original script
+*.orig.py
